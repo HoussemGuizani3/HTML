@@ -1,0 +1,1185 @@
+<html>
+
+<head>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <title>Spotify - Web Player: Music for you</title>
+    <link rel="stylesheet" href="index.css" />
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav_header" id="nav_header">
+            <div class="nav_header_left">
+                <div class="logo">
+                    <a href="index.html"><img class="icone_img" src="images/logo.png" alt="no images"
+                            title="Spotify"></a>
+                </div>
+                <div class="nav_header_home">
+                    <img class="icone_img" src="images/accueil.png" alt="no images" title="Home"
+                        onclick="visibleSection()">
+                    <div class="nav_header_home_search">
+                        <a href=""><img class="icone_img_search" src="images/loupe.png" alt="no imges"
+                                title="Search"></a>
+                        <input value="" id="input_search" type="text" name="input_search"
+                            placeholder="          What do you want to play?" class="input_search">
+                        <img class="icone_img_app" src="images/navigateur.png" alt="No images" title="Browse"
+                            onclick="visibileBrowse()">
+                    </div>
+                </div>
+            </div>
+            <div class="nav_header_rigth">
+                <div class="user_action">
+
+                    <span><a href="">Premium</a></span>
+                    <span><a href="">Support</a></span>
+                    <span><a href="">Download</a></span>
+
+                </div>
+                <div class="user_action_login">
+                    <div>
+                        <span> | </span>
+                    </div>
+                    <div class="Download_header">
+                        <a href=""><img src="images/telechargement-direct.png" class="icone_img_download"
+                                alt="no image install"></a>
+                        <span><a href="">Install App</a></span>
+                    </div>
+                    <div class="user_action_bt">
+                        <span><a href="signup.html">Sign up</a></span>
+                        <button class="bt_login" id="bt_login" onclick="linkButtonLogin()"> Log in</button>
+                    </div>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+    <section>
+        <div class="section">
+            <div class="section_library">
+                <h3>Your Library</h3>
+                <button type="button" class="section_library_bt" title="Create a playlist,Folder,or Jam"> +
+                    Create</button>
+            </div>
+
+            <div class="section_playlist">
+                <div class="section_playlist_title">
+                    <h3>Create your first playlist</h3>
+                    <span>It's easy, we'll help you</span>
+                </div>
+                <div>
+                    <button type="button" onclick="visibleTooltip()">Create playlist</button>
+
+                </div>
+
+            </div>
+
+            <div class="section_podcast">
+                <div>
+                    <h3>Let's find some podcasts to follow</h3>
+                    <span>We'll keep you updated on new episodes</span>
+                </div>
+                <div>
+                    <button type="button" onclick="visiblePodcast()">Browse podcasts</button>
+                </div>
+
+            </div>
+
+            <div class="section_cookies">
+                <span>Legal</span>
+                <span>Safety & Privacy Center</span>
+                <span>Privacy Policy</span>
+                <span>Cookies</span>
+                <span>About Ads</span>
+                <span>Accessibility</span>
+                <div class="Cookies">
+                    <span>Cookies</span>
+                </div>
+            </div>
+            <div class="section_language_bt">
+
+                <button type="button" onclick="Visibleaside()"> <img src="images/site-internet.png"> English</button>
+            </div>
+        </div>
+        <div class="tooltip" id="tooltip">
+            <div class="tooltip_content">
+                <h3>Create a playlist</h3>
+                <span>log in to create and share playlists.</span>
+            </div>
+            <div class="popover">
+                <span onclick="invisibleTooltip()">Not now</span>
+                <button id="btLogin" onclick="linkButtonLogin()">Log in</button>
+            </div>
+
+        </div>
+        <div class="section_menu" id="section_menu">
+
+            <div>
+                <div class="section_trending_title">
+                    <h2><a class="section_title_h" href="">Trending songs</a></h2>
+                    <h4><a class="section_title_h" href="">Show all</a></h4>
+                </div>
+                <div class="section_menu_trending">
+
+                    <div class="media_card" id="media_card1" onclick="VisibleIconeJouer('media_card1' ,'icone_jouer1')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer1">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card2"
+                        onclick="VisibleIconeJouer('media_card2' , 'icone_jouer2')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer2">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card3" onclick="VisibleIconeJouer('media_card3' ,'icone_jouer3')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer3">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card4" onclick="VisibleIconeJouer('media_card4' ,'icone_jouer4')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer4">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card5" onclick="VisibleIconeJouer('media_card5' ,'icone_jouer5')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer5">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card6" onclick="VisibleIconeJouer('media_card6' ,'icone_jouer6')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer6">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card7" onclick="VisibleIconeJouer('media_card7' ,'icone_jouer7')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer7">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card8" onclick="VisibleIconeJouer('media_card8' ,'icone_jouer8')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer8">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card9" onclick="VisibleIconeJouer('media_card9' ,'icone_jouer9')">
+                        <div class="media_card_images">
+                            <img src="images/gamra.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer9">
+                        </div>
+                        <span><a class="media_card_title" href="">Gamra</a></span>
+                        <div class="media_card_name_artists">
+                            <img src="">
+                            <span><a class="media_card_name_artists" href="">Mortadha Ftiti</a></span>
+                            <span><a href=""></a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="section_artists_title">
+                    <h2><a class="section_title_h" href="">Popular artists</a></h2>
+                    <h4><a class="section_title_h" href="">Show all</a></h4>
+                </div>
+                <div class="section_menu_artists">
+                    <div class="artist_card" id="artist_card1"
+                        onclick="VisibleIconeJouer('artist_card1' ,'icone_jouer37')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer37">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+                        </div>
+                    </div>
+
+                    <div class="artist_card" id="artist_card2"
+                        onclick="VisibleIconeJouer('artist_card2' ,'icone_jouer38')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer38">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+                        </div>
+                    </div>
+                    <div class="artist_card" id="artist_card3"
+                        onclick="VisibleIconeJouer('artist_card3' ,'icone_jouer39')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer39">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+                        </div>
+                    </div>
+                    <div class="artist_card" id="artist_card4"
+                        onclick="VisibleIconeJouer('artist_card4' ,'icone_jouer40')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer40">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+                        </div>
+                    </div>
+                    <div class="artist_card" id="artist_card5"
+                        onclick="VisibleIconeJouer('artist_card5' ,'icone_jouer41')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer41">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+                        </div>
+                    </div>
+                    <div class="artist_card" id="artist_card6"
+                        onclick="VisibleIconeJouer('artist_card6' ,'icone_jouer42')">
+                        <div class="media_card_images">
+                            <img src="images/samara.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer42">
+                        </div>
+
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">Samara</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+
+                        </div>
+                    </div>
+
+                    <div class="artist_card" id="artist_card7"
+                        onclick="VisibleIconeJouer('artist_card7' ,'icone_jouer43')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer43">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+
+                        </div>
+                    </div>
+
+                    <div class="artist_card" id="artist_card8"
+                        onclick="VisibleIconeJouer('artist_card8' ,'icone_jouer44')">
+                        <div class="media_card_images">
+                            <img src="images/samara.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer44">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">Samara</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+
+                        </div>
+                    </div>
+
+                    <div class="artist_card" id="artist_card9"
+                        onclick="VisibleIconeJouer('artist_card9' ,'icone_jouer45')">
+                        <div class="media_card_images">
+                            <img src="images/ALA.jpg" class="img_artist" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer45">
+                        </div>
+                        <div class="media_card_artists">
+                            <span><a class="media_name_artist" href="">A.L.A</a></span>
+                            <span><a class="media_card_lien_artists" href="">Artist</a></span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="section_album_title">
+                    <h2><a class="section_title_h" href="">Popular albums and singles</a></h2>
+                    <h4><a class="section_title_h" href="">Show all</a></h4>
+
+                </div>
+                <div class="section_menu_album">
+                    <div class="media_card" id="media_card10"
+                        onclick="VisibleIconeJouer('media_card10' ,'icone_jouer10')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer10">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card11"
+                        onclick="VisibleIconeJouer('media_card11' ,'icone_jouer11')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer11">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card12"
+                        onclick="VisibleIconeJouer('media_card12' ,'icone_jouer12')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer12">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card13"
+                        onclick="VisibleIconeJouer('media_card13' ,'icone_jouer13')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer13">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card14"
+                        onclick="VisibleIconeJouer('media_card14' ,'icone_jouer14')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer14">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card15"
+                        onclick="VisibleIconeJouer('media_card15' ,'icone_jouer15')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer15">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card16"
+                        onclick="VisibleIconeJouer('media_card16' ,'icone_jouer16')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer16">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+                    <div class="media_card" id="media_card17"
+                        onclick="VisibleIconeJouer('media_card17' ,'icone_jouer17')">
+                        <div class="media_card_images">
+                            <img src="images/hubrid_ala.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer17">
+                        </div>
+
+                        <div class="media_card_album">
+                            <span><a class="card_title_album" href="">Hybrid</a></span>
+                            <span><a class="card_title_artist" href="">A.L.A</a></span>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <div>
+                <div class="section_Radio_title">
+                    <h2><a class="section_title_h" href="">Popular radio</a></h2>
+                    <h4><a class="section_title_h" href="">Show all</a></h4>
+
+                </div>
+                <div class="section_menu_radio">
+                    <div class="media_card" id="media_card18"
+                        onclick="VisibleIconeJouer('media_card18' ,'icone_jouer18')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer18">
+                        </div>
+
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card19"
+                        onclick="VisibleIconeJouer('media_card19' ,'icone_jouer19')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer19">
+                        </div>
+
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card20"
+                        onclick="VisibleIconeJouer('media_card20' ,'icone_jouer20')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer20">
+                        </div>
+
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card21"
+                        onclick="VisibleIconeJouer('media_card21' ,'icone_jouer21')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer21">
+                        </div>
+
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card22"
+                        onclick="VisibleIconeJouer('media_card22' ,'icone_jouer22')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer22">
+                        </div>
+
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+                    <div class="media_card" id="media_card23"
+                        onclick="VisibleIconeJouer('media_card23' ,'icone_jouer23')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer23">
+                        </div>
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+                    <div class="media_card" id="media_card24"
+                        onclick="VisibleIconeJouer('media_card24' ,'icone_jouer24')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer24">
+                        </div>
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+                    <div class="media_card" id="media_card25"
+                        onclick="VisibleIconeJouer('media_card25' ,'icone_jouer25')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer25">
+                        </div>
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+                    <div class="media_card" id="media_card26"
+                        onclick="VisibleIconeJouer('media_card26' ,'icone_jouer26')">
+                        <div class="media_card_images">
+                            <img src="images/radio_hosni.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer26">
+                        </div>
+                        <span>With Cheb Amrou, zahouania,Mimoun el...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+
+                <div class="section_charts_title">
+                    <h2><a class="section_title_h" href="">Fearured Charts</a></h2>
+                    <h4><a class="section_title_h" href="">Show all</a></h4>
+
+                </div>
+                <div class="section_menu_charts">
+                    <div class="media_card" id="media_card27"
+                        onclick="VisibleIconeJouer('media_card27' ,'icone_jouer27')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer27">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card28"
+                        onclick="VisibleIconeJouer('media_card28' ,'icone_jouer28')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer28">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card29"
+                        onclick="VisibleIconeJouer('media_card29' ,'icone_jouer29')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer29">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card30"
+                        onclick="VisibleIconeJouer('media_card30' ,'icone_jouer30')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer30">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card31"
+                        onclick="VisibleIconeJouer('media_card31' ,'icone_jouer31')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer31">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+
+                    <div class="media_card" id="media_card32"
+                        onclick="VisibleIconeJouer('media_card32' ,'icone_jouer32')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer32">
+                        </div>
+
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+                    <div class="media_card" id="media_card33"
+                        onclick="VisibleIconeJouer('media_card33' ,'icone_jouer33')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer33">
+                        </div>
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+                    <div class="media_card" id="media_card34"
+                        onclick="VisibleIconeJouer('media_card34' ,'icone_jouer34')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer34">
+                        </div>
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+                    <div class="media_card" id="media_card35"
+                        onclick="VisibleIconeJouer('media_card35' ,'icone_jouer35')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer35">
+                        </div>
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+                    <div class="media_card" id="media_card36"
+                        onclick="VisibleIconeJouer('media_card36' ,'icone_jouer36')">
+                        <div class="media_card_images">
+                            <img src="images/top_50.jpg" class="img_card" alt="no image">
+                            <img src="images/jouer.png" class="icone_jouer_invisible  icone_jouer_visible"
+                                id="icone_jouer36">
+                        </div>
+                        <span>You weekly update of the most played track ...</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <hr>
+            </div>
+            <div class="footer_menu">
+                <div class="data_footer">
+                    <h2>Company</h2>
+                    <span><a href="">About</a></span>
+                    <span><a href="">Jobs</a></span>
+                    <span><a href="">For the Record</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Communities</h2>
+                    <span><a href="">For Artists</a></span>
+                    <span><a href="">Developers</a></span>
+                    <span><a href="">Advertising</a></span>
+                    <span><a href="">Investors</a></span>
+                    <span><a href="">Vendors</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Useful links</h2>
+                    <span><a href="">Support</a></span>
+                    <span><a href="">Free Mobile App</a></span>
+                    <span><a href="">Popular by Country</a></span>
+                    <span><a href="">Import your music</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Spotify Plans</h2>
+                    <span><a href="">Premium Individual</a></span>
+                    <span><a href="">Premium Duo</a></span>
+                    <span><a href="">Premium Family</a></span>
+                    <span><a href="">Premium Student</a></span>
+                    <span><a href="">Spotify Free</a></span>
+                </div>
+
+                <div class="icone_social_media">
+                    <a href=""><img src="images/noir.png"></a>
+                    <a href=""><img src="images/noir (1).png"></a>
+                    <a href=""><img src="images/facebook.png"></a>
+                </div>
+
+            </div>
+
+            <div>
+                <hr>
+            </div>
+
+            <div class="copyright">
+                <span>2026 Spotify AB</span>
+            </div>
+
+        </div>
+
+        <div class="podcasts_menu" id="podcasts_menu">
+            <div class="podcasts_title">
+                <span>Podcast</span>
+            </div>
+            <div class="pod_menus">
+                <h1>Categories</h1>
+                <div class="categorie_title">
+                    <div class="categorie_menu">
+                        <img src="images/ca1.jpg" class="categorie_choix">
+                        <img src="images/ca2.png" class="categorie_choix">
+                        <img src="images/ca3.png" class="categorie_choix">
+                        <img src="images/ca4.jpg" class="categorie_choix">
+                    </div>
+                    <div class="categorie_menu">
+                        <img src="images/ca1.jpg" class="categorie_choix">
+                        <img src="images/ca2.png" class="categorie_choix">
+                        <img src="images/ca3.png" class="categorie_choix">
+                        <img src="images/ca4.jpg" class="categorie_choix">
+                    </div>
+                    <div class="categorie_menu">
+                        <img src="images/ca1.jpg" class="categorie_choix">
+                        <img src="images/ca2.png" class="categorie_choix">
+
+                    </div>
+
+                </div>
+
+                <button> See all Categories ></button>
+            </div>
+            <hr>
+            <div class="footer_menu">
+                <div class="data_footer">
+                    <h2>Company</h2>
+                    <span><a href="">About</a></span>
+                    <span><a href="">Jobs</a></span>
+                    <span><a href="">For the Record</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Communities</h2>
+                    <span><a href="">For Artists</a></span>
+                    <span><a href="">Developers</a></span>
+                    <span><a href="">Advertising</a></span>
+                    <span><a href="">Investors</a></span>
+                    <span><a href="">Vendors</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Useful links</h2>
+                    <span><a href="">Support</a></span>
+                    <span><a href="">Free Mobile App</a></span>
+                    <span><a href="">Popular by Country</a></span>
+                    <span><a href="">Import your music</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Spotify Plans</h2>
+                    <span><a href="">Premium Individual</a></span>
+                    <span><a href="">Premium Duo</a></span>
+                    <span><a href="">Premium Family</a></span>
+                    <span><a href="">Premium Student</a></span>
+                    <span><a href="">Spotify Free</a></span>
+                </div>
+
+                <div class="icone_social_media">
+                    <a href=""><img src="images/noir.png"></a>
+                    <a href=""><img src="images/noir (1).png"></a>
+                    <a href=""><img src="images/facebook.png"></a>
+                </div>
+
+            </div>
+
+            <div>
+                <hr>
+            </div>
+
+            <div class="copyright">
+                <span>2026 Spotify AB</span>
+            </div>
+        </div>
+
+        <div class="browse_all" id="browse_all">
+            <div class="browse_all_title">
+                <span>Browse all</span>
+            </div>
+
+
+            <div class="browse_menus">
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                </div>
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                </div>
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                </div>
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                </div>
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+                </div>
+                <div class="categorie_menu">
+                    <img src="images/browse1.png" class="categorie_choix">
+                    <img src="images/browse2.png" class="categorie_choix">
+
+                </div>
+            </div>
+            <hr>
+            <div class="footer_menu">
+                <div class="data_footer">
+                    <h2>Company</h2>
+                    <span><a href="">About</a></span>
+                    <span><a href="">Jobs</a></span>
+                    <span><a href="">For the Record</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Communities</h2>
+                    <span><a href="">For Artists</a></span>
+                    <span><a href="">Developers</a></span>
+                    <span><a href="">Advertising</a></span>
+                    <span><a href="">Investors</a></span>
+                    <span><a href="">Vendors</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Useful links</h2>
+                    <span><a href="">Support</a></span>
+                    <span><a href="">Free Mobile App</a></span>
+                    <span><a href="">Popular by Country</a></span>
+                    <span><a href="">Import your music</a></span>
+                </div>
+
+                <div class="data_footer">
+                    <h2>Spotify Plans</h2>
+                    <span><a href="">Premium Individual</a></span>
+                    <span><a href="">Premium Duo</a></span>
+                    <span><a href="">Premium Family</a></span>
+                    <span><a href="">Premium Student</a></span>
+                    <span><a href="">Spotify Free</a></span>
+                </div>
+
+                <div class="icone_social_media">
+                    <a href=""><img src="images/noir.png"></a>
+                    <a href=""><img src="images/noir (1).png"></a>
+                    <a href=""><img src="images/facebook.png"></a>
+                </div>
+
+            </div>
+
+            <div>
+                <hr>
+            </div>
+
+            <div class="copyright">
+                <span>2026 Spotify AB</span>
+            </div>
+        </div>
+    </section>
+
+    <aside id="aside">
+        <div class="header_language">
+            <div class="title_language">
+                <h1>Choose a language</h1>
+                <span>This updates what you read on open.spotify.com</span>
+            </div>
+            <img src="images/marque-de-croix.png" alt="no image" onclick="inVisibleaside()">
+        </div>
+        <hr>
+        <div class="aside_language">
+            <div class="aside_menu_one">
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>Espanol(Argentina)</span>
+                    <span>Espanol(Argentina)</span>
+                </div>
+                <div class="menu">
+                    <span>Hindi</span>
+                    <span>hindi</span>
+                </div>
+                <div class="menu">
+                    <span>Persian</span>
+                    <span>Persian</span>
+                </div>
+                <div class="menu">
+                    <span>Francais Canadien</span>
+                    <span>Canadian French</span>
+                </div>
+                <div class="menu">
+                    <span>Islenska</span>
+                    <span>Icelandic</span>
+                </div>
+                <div class="menu">
+                    <span>test</span>
+                    <span>test</span>
+                </div>
+            </div>
+            <div class="aside_menu_two">
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>Espanol(Argentina)</span>
+                    <span>Espanol(Argentina)</span>
+                </div>
+                <div class="menu">
+                    <span>Hindi</span>
+                    <span>hindi</span>
+                </div>
+                <div class="menu">
+                    <span>Persian</span>
+                    <span>Persian</span>
+                </div>
+                <div class="menu">
+                    <span>Francais Canadien</span>
+                    <span>Canadian French</span>
+                </div>
+                <div class="menu">
+                    <span>Islenska</span>
+                    <span>Icelandic</span>
+                </div>
+            </div>
+            <div class="aside_menu_three">
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>Espanol(Argentina)</span>
+                    <span>Espanol(Argentina)</span>
+                </div>
+                <div class="menu">
+                    <span>Hindi</span>
+                    <span>hindi</span>
+                </div>
+                <div class="menu">
+                    <span>Persian</span>
+                    <span>Persian</span>
+                </div>
+                <div class="menu">
+                    <span>Francais Canadien</span>
+                    <span>Canadian French</span>
+                </div>
+                <div class="menu">
+                    <span>Islenska</span>
+                    <span>Icelandic</span>
+                </div>
+            </div>
+            <div class="aside_menu_four">
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>English</span>
+                    <span>English</span>
+                </div>
+                <div class="menu">
+                    <span>Arabic Egypt</span>
+                    <span>Arabic Egypt</span>
+                </div>
+                <div class="menu">
+                    <span>Català</span>
+                    <span>Catalan</span>
+                </div>
+                <div class="menu">
+                    <span>Greek</span>
+                    <span>Greek</span>
+                </div>
+                <div class="menu">
+                    <span>Espanol(Argentina)</span>
+                    <span>Espanol(Argentina)</span>
+                </div>
+                <div class="menu">
+                    <span>Hindi</span>
+                    <span>hindi</span>
+                </div>
+
+            </div>
+        </div>
+        </div>
+
+    </aside>
+
+
+    <footer>
+        <div class="footer" onclick="linkButtonSign()">
+            <div class="footer_msg">
+                <h3>Preview of spotify</h3>
+                <h3>Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</h3>
+            </div>
+            <button class="footer_bt">Sign up free</button>
+        </div>
+    </footer>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>

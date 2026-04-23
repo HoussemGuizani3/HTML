@@ -1,0 +1,146 @@
+<html>
+
+<head>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <title>Login - Spotify</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="header" id="header">
+            <div class="header_title">
+                <img src="images/logo.png" alt="no images" class="icone_image">
+
+                <h1>Welcome back</h1>
+            </div>
+
+            <div class="header_email">
+
+                <span>Email</span>
+
+                <input value="" type="email" name="email" id="input_email" onchange="checkemail()">
+            </div>
+            <div id="erreur1" class="erreur">
+                <span class="msg_erreur"><img src="images/exclamation.png" /> Please enter your email address</span>
+            </div>
+            <div id="erreur2" class="erreur2">
+                <span class="msg_erreur"><img src="images/exclamation.png" /> Please enter email valid</span>
+            </div>
+            <div class="header_button">
+                <button type="submit" id="next_bt" class="next_bt_enabled next_bt_disabled"
+                    onclick="checkformEmail()">Continue</button>
+            </div>
+            <div class="header_or">
+                <span>or</span>
+            </div>
+            <div class="sign_bt">
+                <button type="button"><img src="images/google.png" class="logo">Sign up with
+                    Google</button>
+                <button type="button"><img src="images/facebook .png" class="logo">Sign up with
+                    Facebook</button>
+                <button type="button"><img src="images/logo-apple.png" class="logo">Sign up with
+                    Apple</button>
+            </div>
+            <div class="header_lien">
+                <span>Don't have an account?</span>
+                <h3><a href="signup.html">Sign up</a></h3>
+            </div>
+            <div class="footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div id="section" class="section">
+            <div class="section_head">
+                <img src="images/logo.png" alt="no image" class="iconee_image">
+            </div>
+            <form method="post" action="index.html" target="_blank" onchange="checkInput()">
+                <div class="section_container">
+                    <div class="container_title">
+                        <span>Enter the 6-digit code sent to </span>
+                        <span>your at <span id="email_resend_code"></span> .</span>
+                    </div>
+                    <div class="container_menu">
+                        <div>
+                            <input value="" type="number" id="input1" name="input1" onclick="lengthInput('input1')" />
+                            <input value="" type="number" id="input2" name="input2" onclick="lengthInput('input2')" />
+                            <input value="" type="number" id="input3" name="input3" onclick="lengthInput('input3')" />
+                            <input value="" type="number" id="input4" name="input4" onclick="lengthInput('input4')" />
+                            <input value="" type="number" id="input5" name="input5" onclick="lengthInput('input5')" />
+                            <input value="" type="number" id="input6" name="input6" onclick="lengthInput('input6')" />
+                        </div>
+                        <div>
+                            <button type="button" id="bt_send" class="bt_send">Resend code</button>
+                        </div>
+                    </div>
+                    <div class="container_button">
+                        <button type="submit" class="btLogin_enabled btLogin_disabled " id="bt_login" disabled>Log
+                            in</button>
+                    </div>
+                    <div>
+                        <button type="reset" class="login_password" onclick="VisibileArticle()">Log in with a password</button>
+                    </div>
+                </div>
+            </form>
+            <div class="section_footer">
+                <span>2026 Spotify AB</span>
+            </div>
+        </div>
+    </section>
+
+    <article>
+        <div class="article" id="article">
+            <form method="get" action="index.html" target="_blank" onchange="checkform()">
+                <div class="article_head">
+
+                    <button type="reset" value="Reset Form" title="return" onclick="Visiblesection()"><img
+                            src="images/dos.png"></button>
+                    <span>Log in with a password</span>
+                </div>
+
+                <div>
+                    <div class="article_form">
+                        <label>Email</label>
+                        <input value="" type="email" id="email" class="inputEmail" onchange="checkemailtwo()">
+
+                        <div>
+                            <span class="msg_erreur2" id="erreur11"><img src="images/exclamation.png" /> Please enter
+                                email
+                                valid</span>
+                        </div>
+                    </div>
+                    <div class="article_form">
+                        <label>Password</label>
+                        <div class="input_pass">
+                            <input value="" type="password" id="password" class="inputPassword"
+                                onchange="checkpassword()">
+                            <i class="fas fa-eye fa-eye-slash" onclick="checkeye()" id="eye"></i>
+
+                            <div>
+                                <span class="msg_erreur2" id="erreur12"><img src="images/exclamation.png" /> Please
+                                    enter
+                                    password
+                                    valid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" id="login" class="bt_Login_enabled bt_Login_disabled" disabled>Log in</button>
+            </form>
+            <div class="article_span">
+                <span onclick="VisibleHeader()">Log in without password</span>
+            </div>
+            <div class="footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+    </article>
+    <script src="login.js"></script>
+</body>
