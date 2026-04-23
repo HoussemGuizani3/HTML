@@ -1,0 +1,233 @@
+<html>
+
+<head>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <title>Sign up - Spotify</title>
+    <link rel="stylesheet" href="signup.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="header" id="header">
+            <img src="images/logo.png" alt="no images" class="icone_image">
+            <div class="header_title">
+                <h1>Sign up to <br>start listening</h1>
+            </div>
+
+            <div class="header_email">
+                <span>Email adress</span>
+                <input value="" type="email" placeholder="  name@domain.com" name="input_email" id="input_email"
+                    onchange="checkemail()">
+
+                <div class="erreur_rejet" id="erreur">
+                    <img src='images/exclamation.png' id="img_erreur" class="img_erreur">
+                    <span id="msgErreur"></span>
+                </div>
+            </div>
+
+            <button type="submit" class="next_bt_enabled next_bt_disabled" id="bt_email"
+                onclick="checkformEmail()">Next</button>
+
+            <span class="header_or">or</span>
+            <div class="sign_bt">
+                <button type="button"><img src="images/google.png" class="logo">Sign up with
+                    Google</button>
+                <button type="button"><img src="images/logo-apple.png" class="logo">Sign up with
+                    Apple</button>
+            </div>
+            <div class="header_lien">
+                <span>Alreadly have an account?</span>
+                <h3><a href="login.html">Log in</a></h3>
+            </div>
+            <div class="footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="section" id="section">
+            <img src="images/logo.png" alt="no images" class="icone_image">
+            <hr>
+            <div class="section_title">
+                <a href="signup.html">
+                    <img src="images/dos.png" alt="no image" class="icone_return">
+                </a>
+                <div class="section_title_text">
+                    <span class="section_title_text_span">Step 1 of 3</span>
+                    <span><b>Create a password</b></span>
+                </div>
+            </div>
+            <div class="section_password">
+                <span>password</span>
+                <div class="input_pass">
+                    <input value="" type="password" name="input_password" id="input_password"
+                        onchange="checkpassword()">
+                    <i class="fas fa-eye fa-eye-slash" onclick="checkeye()" id="eye"></i>
+
+                    <div class="erreur_rejet erreur_valid" id="erreur">
+                        <img src='images/exclamation.png' id="img_erreur" class="img_erreur">
+                        <span id="msgErreurP"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="test_password">
+                <span>Your password must contain at least</span>
+                <div>
+                    <input value='' type='checkbox' name='test_password' id="input_checkOne" />
+                    <label for='lettre'> 1 letter </label>
+                </div>
+                <div>
+                    <input value='' type='checkbox' name='test_password' id="input_checktwo" />
+                    <label for='number'> 1 number or special caracter(exemple:#?!&) </label>
+                </div>
+                <div>
+                    <input value='' type='checkbox' name='test_password' id="input_checkthree" />
+                    <label for='character'> 10 characters </label>
+                </div>
+            </div>
+            <button type="submit" class="next_bt_enabled next_bt_disabled" onclick="checkformPassword()"
+                id="bt_password">Next</button>
+
+            <div class="section_footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+    </section>
+    <article>
+        <div class="article" id="article">
+            <img src="images/logo.png" alt="no images" class="icone_image">
+            <hr>
+            <div class="article_title">
+                <img src="images/dos.png" alt="no image" class="icone_return" onclick="Visiblesection()">
+                <div class="article_title_text">
+                    <span class="section_title_text_span">Step 2 of 3</span>
+                    <span><b>Tell us about yourself</b></span>
+                </div>
+            </div>
+            <div onclick="checkform()">
+                <div class="article_name">
+                    <div class="article_label">
+                        <span><b>Name</b></span>
+                        <span class="section_title_text_span">This name will appear on your profile</span>
+                    </div>
+                    <input value="" type="text" class="input_name" id="input_name" onchange="checkname()">
+                    <span id="msgErreur1" class="erreur_rejet"></span>
+                </div> 
+                <div class="article_date">
+                    <div class="article_label">
+                        <span><b>Date of birth</b></span>
+                        <span class="section_title_text_span">Why do we need your date of birth?<u>Learn
+                                more.</u></span>
+                    </div>
+                    <div>
+                        <input value="" type="number" class="input_day" id="input_day" placeholder="dd"
+                            onchange="checkday()">
+                        <select name="month" class="input_month" id="input_month" onchange="checkmonth()">
+                            <option value="#" disabled selected>Month</option>
+                            <option value="January">January</option>
+                            <option value="February">February</option>
+                            <option value="March">March</option>
+                            <option value="April">April</option>
+                            <option value="May">May</option>
+                            <option value="June">June</option>
+                            <option value="July">July</option>
+                            <option value="August">August</option>
+                            <option value="September">September</option>
+                            <option value="October">October</option>
+                            <option value="November">November</option>
+                            <option value="December">December</option>
+                        </select>
+                        <input value="" type="number" class="input_years" id="input_years" placeholder="yyyy"
+                            onchange="checkyears()">
+                    </div>
+                </div>
+                <div class="article_gender">
+                    <span><b id="label_gender">Gender</b></span>
+                    <span class="section_title_text_span">We use your gender to help personalise our centent
+                        recommendations
+                        and ads for you</span>
+                    <div class="article_gender_choix" id="radio_gender">
+                        <div>
+                            <input value='man' type='radio' id='man' name='gender' onchange="checkRadio()" />
+                            <label for='man'>Man </label>
+                        </div>
+                        <div>
+                            <input value='woman' type='radio' id='woman' name='gender' onchange="checkRadio()" />
+                            <label for='woman'> Woman </label>
+                        </div>
+                        <div>
+                            <input value='other' type='radio' id='other' name='gender' onchange="checkRadio()" />
+                            <label for='other'> Prefer not to say </label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" id="bt_form" class="next_bt_enabled next_bt_disabled"
+                    onclick="submitForm()">Next</button>
+            </div>
+            <div class="article_gender_footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+    </article>
+
+    <aside>
+        <div class="aside" id="aside">
+            <img src="images/logo.png" alt="no images" class="icone_image">
+            <hr>
+            <div class="aside_title">
+                <img src="images/dos.png" alt="no image" class="icone_return" onclick="Visiblearticle()" id="btreturn">
+                <div class="aside_title_text">
+                    <span class="aside_title_text_span">Step 3 of 3</span>
+                    <span><b>Terms & Conditions</b></span>
+                </div>
+            </div>
+            <form method="get" action="login.html" onclick="Checkbox()">
+                <div class="aside_container">
+                    <div class="aside_checkbox">
+                        <div class="aside_checkbox_zone">
+                            <input value='' type='checkbox' id='check1' onchange="Checkbox()" />
+                            <label for='check1'>Please send me news and offers from Spotify </label>
+                        </div>
+
+                        <div class="aside_checkbox_zone">
+                            <input value='' type='checkbox' id='check2' onchange="Checkbox()" />
+                            <label for='check2'> Share my registration data with Spotify's content providers for
+                                marketing
+                                purposes.
+                            </label>
+                        </div>
+                    </div>
+
+
+                    <div class="aside_terms">
+                        <span>Spotify is personalised service.</span>
+                        <span>By clickig on 'Sign up', you agree to Spotify's <u>Terms and Conditions of Use</u>.</span>
+                        <span>By clicking on Sign up, you confirm that you have read how we process your personal data
+                            in
+                            our
+                            <u>Privacy Policy</u>.</span>
+                    </div>
+                </div>
+                <button type="submit" class="next_bt_enabled next_bt_disabled" id="bt_button_check">Sign up</button>
+            </form>
+            <div class="aside_footer">
+                <span>The site is protected by reCAPTCHA and the Google
+                    <u><a href="">Privacy Policy</a></u> and <u><a href="">Terms of Service</a></u> apply.</span>
+            </div>
+        </div>
+
+
+    </aside>
+
+
+
+    <script src="signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,503 @@
+body {
+    background-color: #121212;
+    margin: 0;
+    color: white;
+    padding-top: 80px;
+    padding-bottom: 16px;
+    align-items: center;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+.header {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 460px;
+    display: block;
+
+}
+
+.header_title h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+
+}
+
+.icone_image {
+    width: 40px;
+    margin-top: 24px;
+    margin-left: 50%;
+
+}
+.iconee_image {
+    width: 40px;
+    margin-top: 24px;
+    
+}
+
+.header_email {
+    display: flex;
+    flex-direction: column;
+   
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    margin-bottom: 16px;
+}
+
+.header_email span {
+    font-weight: 800; 
+    align-self: flex-start;
+    margin-left: 70px;
+    
+}
+
+.header_email input {
+    width: 320px;
+    height: 48px;
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 4px;
+}
+
+.header_email input:hover {
+    border-color: white;
+    color: white;
+}
+
+.header_or {
+    margin: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+.header_button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.next_bt_enabled {
+    width: 320px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #1DB954;
+    color: #121212;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+
+}
+
+.next_bt_enabled:hover {
+    background-color: #1ed760;
+}
+
+.next_bt_disabled {
+    width: 320px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #fff;
+    color: #e2e2e2;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: not-allowed;
+
+}
+
+.next_bt_disabled:hover {
+    background-color: #fff;
+    color: #e2e2e2;
+}
+
+.sign_bt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.sign_bt button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    padding-left: 24px;
+    width: 320px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: transparent;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 200;
+}
+
+.sign_bt button:hover {
+    cursor: pointer;
+    width: 340px;
+    border-color: white;
+}
+
+.logo {
+    width: 20px;
+}
+
+.header_lien {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    gap: 0px;
+}
+
+.header_lien a {
+    text-decoration: none;
+    color: white;
+}
+
+.header_lien h3:hover {
+    cursor: pointer;
+    font-size: larger;
+}
+
+.header_lien span {
+    color: #555;
+}
+
+.header .footer {
+    margin-left: 70px;
+}
+.footer {
+    text-align: center;
+    font-size: small;
+    color: #555;
+    
+    margin-top: 40px;
+    width: 340px;
+}
+
+.footer a {
+    color: #555;
+
+}
+
+.footer a:hover {
+    color: #1DB954;
+}
+
+.erreur {
+    display: none;
+}
+.erreur2 {
+    display: none;
+}
+
+.msg_erreur {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    
+    margin-left: 70px;
+    gap: 4px;
+    margin-bottom: 4px;
+    color: #a42012;
+    font-size: 16px;
+    width: 320px;
+    
+}
+.msg_erreur2 {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4px;
+    margin-top: 4px;
+    color: #a42012;
+    font-size: 16px;
+    width: 320px;
+    display: none;
+}
+
+
+.section {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    margin-left: 60px;
+
+    display: none;
+}
+
+.section_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+
+.section_container span {
+    font-weight: 800;
+}
+
+.container_menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.container_menu input {
+    width: 40px;
+    height: 48px;
+    color: white;
+    background-color: #1f1f1f;
+    border: 0.05px solid #555;
+    border-radius: 4px;
+    font-family: impact;
+    text-align: center;
+    font-weight: 900;
+    font-size: large;
+    margin: 4px;
+
+}
+
+.container_menu input::-webkit-outer-spin-button,
+.container_menu input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.container_title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    font-size: large;
+
+}
+
+.btLogin_enabled {
+    width: 260px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #1DB954;
+    color: #121212;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-bottom: 40px;
+
+}
+
+.btLogin_enabled:hover {
+    background-color: #1ed760;
+}
+
+.btLogin_disabled {
+    width: 260px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #fff;
+    color: #e2e2e2;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: not-allowed;
+    margin-bottom: 40px;
+    
+
+}
+
+.btLogin_disabled:hover {
+    background-color: #fff;
+    color: #e2e2e2;
+}
+
+.bt_send {
+    width: 160px;
+    height: 32px;
+    border-radius: 40px;
+    background-color: #1f1f1f;
+    color: white;
+    border: 0.5px solid white;
+    font-size: 16px;
+    margin-bottom: 32px;
+    cursor: pointer;
+}
+.login_password {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.login_password:hover {
+    cursor: pointer;
+}
+
+.section_footer {
+    margin-top: 160px;
+    text-align: end;
+    margin-right: 60px;
+    color: #fff;
+}
+
+
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.article {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-top: 40px;
+    display: none;
+}
+
+.article_head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 16px;
+}
+.article_head button {
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+    padding-left: 0;
+}
+.article_form {
+    display: flex;
+    flex-direction: column;
+    
+    margin-bottom: 24px;
+}
+
+.article_form input {
+    width: 320px;
+    height: 48px;
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 4px;
+}
+
+.article_form input:hover {
+    border-color: white;
+    color: white;
+}
+
+.bt_Login_enabled {
+    width: 320px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #1DB954;
+    color: #121212;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-bottom: 40px;
+
+}
+
+.bt_Login_enabled:hover {
+    background-color: #1ed760;
+   
+}
+
+.bt_Login_disabled {
+    width: 320px;
+    height: 48px;
+    border-radius: 40px;
+    background-color: #fff;
+    color: #e2e2e2;
+    border: 0;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: not-allowed;
+    margin-bottom: 40px;
+
+}
+
+.bt_Login_disabled:hover {
+    background-color: #fff;
+    color: #e2e2e2;
+}
+
+.article_span {
+    width: 320px;
+    text-align: center;
+    margin-bottom: 140px;
+}
+.article_span:hover {
+    cursor: pointer;
+}
+
+.fa-eye {
+    color: white;
+    font-size: 16px;
+    position: absolute;
+    cursor: pointer;
+    right: 30px;
+    bottom: 16px;
+
+}
+
+.fa-eye-slash {
+    color: white;
+    font-size: 16px;
+    position: absolute;
+    cursor: pointer;
+    right: 30px;
+    bottom: 16px;
+}
+.input_pass  {
+    position: relative;
+    overflow: hidden;
+    
+    
+}
+.icone_return {
+    width: 32px;
+    height: 24px;
+    margin-bottom: 8px;
+   
+    
+}
+.icone_return:hover{
+    cursor: pointer;
+    background-color:#1f1f1f;
+    border-radius: 100%;
+}
